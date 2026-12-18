@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-carbon-post-bc371d3d",
+  "title": "Carbon Post",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-carbon-post-bc371d3d-a.gbc",
+      "sha256": "bc371d3d54e13659b31417822fa81ec07474b54ac3e36780362faef6f99f2ddd",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Turn-based puzzle"
+  ],
+  "description": "Print your last four steps as a moving carbon copy. Swap places mid-route to cross ink, leave the copy on a pressure pad or reach the upper balcony.",
+  "controls": [
+    "D-pad walks and records. Each step advances the copy once.",
+    "A prints at the blue press or replaces the copy. Walls cost the copy one step.",
+    "B swaps on dry land. The copy keeps its remaining arrows.",
+    "Start opens the field guide. Select retries the room.",
+    "A begins or accepts a delivery. B retries a delivery."
+  ],
+  "instructions": "Deliver four letters to green mailboxes. Collect all four stamps in 64 turns for the gold postmark.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/carbon-post",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
